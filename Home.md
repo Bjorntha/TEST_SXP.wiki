@@ -10,6 +10,8 @@ Vous trouverez sur cette page toutes les informations concernant le projet Test 
 
 [Architecture globale du projet](https://github.com/Bjorntha/TEST_SXP/wiki/Architecture-globale-du-projet)
 
+[Tests corrigés](https://github.com/Bjorntha/TEST_SXP/wiki/Tesrs-Corrig%C3%A9s)
+
 [TODO Liste des bugs et Evolutions](https://github.com/Bjorntha/TEST_SXP/wiki/TODO-Liste-des-bugs-et-%C3%A9volutions-souhait%C3%A9es)
 
 [Informations utiles pour un M1 Novice](https://github.com/Bjorntha/TEST_SXP/wiki/Informations-utiles-pour-un-M1-novice)
