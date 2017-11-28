@@ -1,6 +1,6 @@
 Bienvenue sur le wiki de TestSXP!
 
-Vous trouverez sur cette page toutes les informations concernant le projet Test SXP et des liens vers le projet parent : SXP
+Vous trouverez sur cette page toutes les informations concernant le projet Test SXP et des liens vers le projet parent : SXP (https://github.com/pja35/SXP/wiki)
 
 [Présentation SXP](https://github.com/Bjorntha/TEST_SXP/wiki/Pr%C3%A9sentation-SXP)
 
