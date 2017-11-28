@@ -1,0 +1,1 @@
+Toutes les informations nécessaires à l'utilisation de SXP se trouvent également sur le wiki officiel de SXP (https://github.com/pja35/SXP/wiki).
