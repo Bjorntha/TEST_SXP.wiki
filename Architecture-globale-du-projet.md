@@ -5,7 +5,7 @@ L'architecture globale de Test SXP est exactement la même que celle de SXP :
 Le diagramme UML ci-dessus est l'un de ceux disponibles sur la page du Wiki officiel de SXP (https://github.com/pja35/SXP/wiki) sous la rubrique architecture. Il s'agit du diagramme illustrant le cœur du projet. 
 Pour Test SXP, nous avons surtout travaillé sur les tests du module Network ainsi que sur d'autres classes de Test liées au problème des bases de données (Controller et Protocols principalement).
 
-Les principaux package pour les classes sont : 
+Les principaux packages pour les classes sont : 
 
 - Controller
 - Crypt
@@ -14,6 +14,6 @@ Les principaux package pour les classes sont :
 - Protocol
 - Rest
 
-Pour les Tests, il y existe des packages identiques à ceux ci-dessus, avec en plus le packages « utils » servant de boite à outils pour les classes de test.
+Pour les Tests, il y existe des packages identiques à ceux ci-dessus, avec en plus le package « utils » servant de boite à outils pour les classes de test.
 
-Puisque n'avons implémenter que de Tests, il n'y a pas de points spécialement difficiles à comprendre hormis ceux inhérent au projet SXP originel et aux tests Junit.
+Puisque nous n'avons implémenté que de tests, il n'y a pas de points spécialement difficiles à comprendre hormis ceux inhérents au projet SXP originel et aux tests Junit.
