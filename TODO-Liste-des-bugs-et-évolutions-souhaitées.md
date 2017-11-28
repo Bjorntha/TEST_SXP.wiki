@@ -1,6 +1,6 @@
 # Bugs :
 - Bases de données :
-	Lors des gradles build sur Eclipse, nous avons observé qu'il y un cycle au niveau des erreurs. 	Si on effectue un gradle build, les tests se déroulent bien pour une grande majorité sauf ceux liées aux classes de test
+	Lors des gradles build sur Eclipse, nous avons observé qu'il y un cycle au niveau des erreurs. 	Si on effectue un gradle build, les tests se déroulent bien pour une grande majorité sauf ceux liées aux classes de test :
 
 	 protocol.imp.SigmaEstablisherTest (tous les test peuvent ne pas passer)
 
@@ -11,7 +11,7 @@
 	Les erreurs affichées sont principalement des java.lang.AssertionError pour 	CryptoMessageManagerDecoratorTest 
 	ou des org.bouncycastle.crypto.DataLengthException: input too large for ElGamal cipher 	with 125 characters pour SigmaEstablisherTest
 
-	Une fois ces tests effectués, si on refait un gradle build, les tests B et C de  	controller/managers.CryptoMessageManagerDecoratorTest passent mais on a de nouveaux problèmes sur les classes de testable
+	Une fois ces tests effectués, si on refait un gradle build, les tests B et C de  	controller/managers.CryptoMessageManagerDecoratorTest passent mais on a de nouveaux problèmes sur les classes de test :
 
 	controller.controllerTest
 
@@ -24,7 +24,7 @@
 	Nous avons également remarqué que d'après le fichier de résultats de tests de Controller Test, il manque le fichier service.properties dans SXP/.db-5600/simpleDb.
 
 
-	En accédant à de dossier via une console, on remarque que le fichier contient beaucoup des fichiers après les affichages d'erreur "ClassMethod" et aucun si les tests se passent bien. Il est probable que lorsque les tests se passent normalement et que les fichiers utilisés sont 	supprimés, il ne sont pas recréés lors des tests suivants, ce qui entraîne une erreur puis seulement une recréation des fichiers, permettant aux prochains tests de passer et ainsi de suite.
+	En accédant à de dossier via une console, on remarque que le dossier contient beaucoup des fichiers après les affichages d'erreur "ClassMethod" et aucun si les tests se passent bien. Il est probable que lorsque les tests se passent normalement et que les fichiers utilisés sont supprimés, il ne sont pas recréés lors des tests suivants, ce qui entraîne une erreur. Le fichiers serait alors recréés après ces erreurs, permettant aux prochains tests de passer et ainsi de suite.
 
 - Aspect Réseau
 
