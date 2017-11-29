@@ -8,7 +8,7 @@ Les auteurs de ce projet sont :
 - Julien Prudhomme, étudiant en informatique à l'université d'Aix-Marseille (julien.prudhomme@etu.univ-amu.fr)
 - Abderrahim Radoua  étudiant en informatique à l'université d'Aix-Marseille (abderrahim.radoua@etu.univ-amu.fr)
 
-Notre groupe, Test SXP, a pour but de rendre testable via JUnit certains éléments ne l'étant pas encore et de corriger un problème de persistance des bases de données.
+Notre groupe, Test SXP, a pour but de rendre testable via JUnit certains éléments ne l'étant pas encore, de corriger un problème de persistance des bases de données ainsi que de corriger certains gradle build présentant des erreurs.
 Les membres du groupe sont :
 
 - Ana Velasquez, étudiante en informatique à l'université d'Aix-Marseille (ana.VELASQUEZ-CARDONA@etu.univ-amu.fr)
