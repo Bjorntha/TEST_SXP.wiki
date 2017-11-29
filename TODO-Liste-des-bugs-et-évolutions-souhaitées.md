@@ -65,3 +65,4 @@
 
 	    -RequestUserMessage
 - Utiliser un cadre de simulation (Mocking Framework), pour avancer un peu plus rapidement sur le développement des tests unitaires dans une application qu'on ne connais pas, il est recommandable d'utiliser le framework Mockito, il permet de "mock up" automatiquement les objets java, ça nous permet de configurer un environnement contrôlé avec des comportements déterministes strictement définis par tous les objets impliqués dans la classe en question. Le meilleur endroit pour l'utiliser est dans la classe où toutes ses dépendances sont clairement montrées dans les constructeurs ou les méthodes.
+- Écrire les test d'intégration ou les identifier, pour pouvoir tester le module network dans un environnement qui ne soit pas local (Réviser Docker et Travis CI).
