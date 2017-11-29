@@ -26,8 +26,6 @@
 
 	En accédant à de dossier via une console, on remarque que le dossier contient beaucoup des fichiers après les affichages d'erreur "ClassMethod" et aucun si les tests se passent bien. Il est probable que lorsque les tests se passent normalement et que les fichiers utilisés sont supprimés, il ne sont pas recréés lors des tests suivants, ce qui entraîne une erreur. Le fichiers serait alors recréés après ces erreurs, permettant aux prochains tests de passer et ainsi de suite.
 
-- Aspect Réseau
-
 ## Évolutions :
 - Il faudrait réussir à régler le problème des bases de données. Pour cela, il serait utile de commencer par vérifier plus en profondeur la disparition des fichiers dans le dossier
  /SXP/.db-5600/simpleDb.
@@ -55,8 +53,6 @@
 
 	    -JxtaUserSenderService
 
-	    -AdvertisementBridge
-
 	    -JxtaItemsSenderService
 
 	    -JxtaMessageSenderService
@@ -68,3 +64,4 @@
 	    -RequestMessageUserMessage
 
 	    -RequestUserMessage
+- Utiliser un cadre de simulation (Mocking Framework), pour avancer un peu plus rapidement sur le développement des tests unitaires dans une application qu'on ne connais pas, il est recommandable d'utiliser le framework Mockito, il permet de "mock up" automatiquement les objets java, ça nous permet de configurer un environnement contrôlé avec des comportements déterministes strictement définis par tous les objets impliqués dans la classe en question. Le meilleur endroit pour l'utiliser est dans la classe où toutes ses dépendances sont clairement montrées dans les constructeurs ou les méthodes.
