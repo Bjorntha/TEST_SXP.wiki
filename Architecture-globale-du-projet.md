@@ -7,12 +7,12 @@ Pour Test SXP, nous avons surtout travaillé sur les tests du module Network ain
 
 Les principaux packages pour les classes sont : 
 
-- Controller
-- Crypt
-- Model
-- Network
-- Protocol
-- Rest
+- Controller : module servant de coeur à SXP,
+- Crypt : module dédié aux protocoles de sécurité et de cryptage,
+- Model : module gérant les bases de données,
+- Network : module s'occupant de tous les aspects réseau, y compris le système de Pair à Pair,
+- Protocol : module responsable de la gestion des contrats entre deux clients,
+- Rest : module permettant l'authentification d'un client.
 
 Pour les Tests, il y existe des packages identiques à ceux ci-dessus, avec en plus le package « utils » servant de boite à outils pour les classes de test.
 
